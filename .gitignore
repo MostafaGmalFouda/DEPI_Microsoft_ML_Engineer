@@ -25,3 +25,17 @@ logs/
 Thumbs.db
 
 *.pdf
+
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.svg
+*.tiff
+*.ico
+
+seg_pred/
+seg_test/
+seg_train/
